@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="126" viewBox="0 0 1200 126" fill="none" role="img" aria-label="Ready to build your next product? Contact Aram Grigoryan">
+  <defs>
+    <linearGradient id="cta-bg-dark" x1="0" y1="0" x2="1200" y2="126" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="65%" stop-color="#172554"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .font-sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  <rect x="0.75" y="0.75" width="1198.5" height="124.5" rx="16" fill="url(#cta-bg-dark)" stroke="#1E3A8A" stroke-width="1.5"/>
+  <text x="44" y="50" class="font-sans" font-size="24" font-weight="800" fill="#F8FAFC" letter-spacing="-0.4">Building a SaaS MVP, AI agent workflow, or high-craft web platform?</text>
+  <text x="44" y="82" class="font-sans" font-size="14.5" fill="#CBD5E1">Send a brief overview of your goals, timeline, and stack — I'll respond within a few hours with an architectural approach.</text>
+  <rect x="960" y="40" width="196" height="46" rx="11" fill="#064E3B" fill-opacity="0.55" stroke="#10B981" stroke-opacity="0.55" stroke-width="1.2"/>
+  <circle cx="984" cy="63" r="4.5" fill="#34D399"/>
+  <text x="998" y="67.5" class="font-mono" font-size="12" font-weight="600" fill="#A7F3D0">FAST REPLY · GMT+4</text>
+</svg>

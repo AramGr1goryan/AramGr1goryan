@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" fill="none" role="img" aria-label="Aram Grigoryan — Full-Stack Systems Architect and AI Engineer">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1200" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <radialGradient id="glow-blue-l" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(980 50) rotate(140) scale(480 300)">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#EFF6FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line-l" x1="0" y1="0" x2="520" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D4ED8"/>
+      <stop offset="60%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid-light" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#0F172A" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <clipPath id="card-clip-l">
+      <rect x="0" y="0" width="1200" height="330" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .font-sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .font-mono { font-family: ui-monospace, 'Cascadia Code', 'JetBrains Mono', SFMono-Regular, Menlo, Consolas, monospace; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    .pulse-ring { animation: pulse 2.4s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#card-clip-l)">
+    <rect width="1200" height="330" fill="url(#bg-light)"/>
+    <rect width="1200" height="330" fill="url(#grid-light)"/>
+    <rect width="1200" height="330" fill="url(#glow-blue-l)"/>
+    <rect x="0" y="0" width="1200" height="3.5" fill="url(#accent-line-l)"/>
+
+    <!-- Status Pill -->
+    <rect x="48" y="36" width="388" height="30" rx="15" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+    <circle class="pulse-ring" cx="68" cy="51" r="6.5" fill="#10B981" fill-opacity="0.25"/>
+    <circle cx="68" cy="51" r="3.5" fill="#059669"/>
+    <text x="84" y="55" class="font-mono" font-size="11.5" font-weight="600" fill="#065F46" letter-spacing="0.4">AVAILABLE FOR FREELANCE &amp; AI/SAAS CONTRACTS</text>
+
+    <!-- Top-Right Location Badge -->
+    <rect x="920" y="36" width="232" height="30" rx="15" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="1036" y="55" text-anchor="middle" class="font-mono" font-size="11.5" fill="#475569">Yerevan (GMT+4) · Remote</text>
+
+    <!-- Main Copy -->
+    <text x="48" y="132" class="font-sans" font-size="48" font-weight="800" fill="#0F172A" letter-spacing="-1.2">Aram Grigoryan</text>
+    <text x="48" y="170" class="font-sans" font-size="22" font-weight="700" fill="#1D4ED8" letter-spacing="-0.3">Full-Stack Systems Architect &amp; AI Engineer</text>
+
+    <text x="48" y="210" class="font-sans" font-size="15.5" fill="#334155">I architect and ship production SaaS platforms, governed multi-agent AI systems,</text>
+    <text x="48" y="233" class="font-sans" font-size="15.5" fill="#334155">FinTech ledgers, concurrency-safe booking engines, and Telegram Mini Apps.</text>
+
+    <!-- Core Stack Chips -->
+    <g transform="translate(48, 260)">
+      <rect x="0" y="0" width="94" height="28" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="47" y="18" text-anchor="middle" class="font-mono" font-size="11.5" fill="#1E293B">TypeScript</text>
+
+      <rect x="104" y="0" width="96" height="28" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="152" y="18" text-anchor="middle" class="font-mono" font-size="11.5" fill="#1E293B">Next.js 16</text>
+
+      <rect x="210" y="0" width="94" height="28" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="257" y="18" text-anchor="middle" class="font-mono" font-size="11.5" fill="#1E293B">Laravel 13</text>
+
+      <rect x="314" y="0" width="98" height="28" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="363" y="18" text-anchor="middle" class="font-mono" font-size="11.5" fill="#1E293B">PostgreSQL</text>
+
+      <rect x="422" y="0" width="92" height="28" rx="7" fill="#EFF6FF" stroke="#93C5FD" stroke-width="1"/>
+      <text x="468" y="18" text-anchor="middle" class="font-mono" font-size="11.5" font-weight="600" fill="#1D4ED8">AI Agents</text>
+
+      <rect x="524" y="0" width="128" height="28" rx="7" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+      <text x="588" y="18" text-anchor="middle" class="font-mono" font-size="11.5" fill="#1E293B">Telegram Apps</text>
+    </g>
+
+    <!-- Right Engineering Snapshot Panel -->
+    <g transform="translate(772, 92)">
+      <rect x="0" y="0" width="380" height="196" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.2"/>
+      <text x="22" y="30" class="font-mono" font-size="11" font-weight="600" fill="#64748B" letter-spacing="0.9">PRODUCTION TRACK RECORD</text>
+      <line x1="22" y1="42" x2="358" y2="42" stroke="#E2E8F0" stroke-width="1"/>
+
+      <rect x="22" y="56" width="160" height="56" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="36" y="82" class="font-sans" font-size="22" font-weight="800" fill="#0F172A">9+ Systems</text>
+      <text x="36" y="100" class="font-sans" font-size="11.5" fill="#64748B">Shipped to production</text>
+
+      <rect x="198" y="56" width="160" height="56" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="212" y="82" class="font-sans" font-size="22" font-weight="800" fill="#1D4ED8">7 AI Roles</text>
+      <text x="212" y="100" class="font-sans" font-size="11.5" fill="#64748B">Governed multi-agent OS</text>
+
+      <rect x="22" y="124" width="160" height="56" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="36" y="150" class="font-sans" font-size="22" font-weight="800" fill="#0F172A">50+ Models</text>
+      <text x="36" y="168" class="font-sans" font-size="11.5" fill="#64748B">Multi-tenant ERP core</text>
+
+      <rect x="198" y="124" width="160" height="56" rx="9" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="212" y="150" class="font-sans" font-size="22" font-weight="800" fill="#059669">End-to-End</text>
+      <text x="212" y="168" class="font-sans" font-size="11.5" fill="#64748B">DB, API, UI &amp; DevOps</text>
+    </g>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="328.5" rx="17.25" stroke="#CBD5E1" stroke-width="1.5"/>
+  </g>
+</svg>

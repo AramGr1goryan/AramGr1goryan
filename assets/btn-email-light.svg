@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="44" viewBox="0 0 256 44" fill="none" role="img" aria-label="Email aramgrigoryan2k4@gmail.com">
+  <style>.font-sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }</style>
+  <rect x="0.75" y="0.75" width="254.5" height="42.5" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="16" y="15" width="16" height="12" rx="2" stroke="#475569" stroke-width="1.6"/>
+  <path d="M17 16.5L24 21.5L31 16.5" stroke="#475569" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="42" y="26.5" class="font-sans" font-size="13.5" font-weight="600" fill="#0F172A">aramgrigoryan2k4@gmail.com</text>
+</svg>
