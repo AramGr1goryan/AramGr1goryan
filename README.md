@@ -7,11 +7,19 @@
 </div>
 
 <p align="center">
+  <a href="https://aramgr1goryan.github.io">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-portfolio-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/btn-portfolio-light.svg" />
+      <img alt="Live Portfolio" src="./assets/btn-portfolio-dark.svg" height="40" />
+    </picture>
+  </a>
+  &nbsp;
   <a href="https://t.me/aramgyan">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-telegram-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/btn-telegram-light.svg" />
-      <img alt="Telegram @aramgyan" src="./assets/btn-telegram-dark.svg" height="42" />
+      <img alt="Telegram @aramgyan" src="./assets/btn-telegram-dark.svg" height="40" />
     </picture>
   </a>
   &nbsp;
@@ -19,7 +27,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-email-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/btn-email-light.svg" />
-      <img alt="Email aramgrigoryan2k4@gmail.com" src="./assets/btn-email-dark.svg" height="42" />
+      <img alt="Email aramgrigoryan2k4@gmail.com" src="./assets/btn-email-dark.svg" height="40" />
     </picture>
   </a>
   &nbsp;
@@ -27,7 +35,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-linkedin-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/btn-linkedin-light.svg" />
-      <img alt="LinkedIn a-g-yan" src="./assets/btn-linkedin-dark.svg" height="42" />
+      <img alt="LinkedIn a-g-yan" src="./assets/btn-linkedin-dark.svg" height="40" />
     </picture>
   </a>
 </p>
@@ -144,13 +152,16 @@ I take products from database schema and AI architecture all the way to polished
         </p>
       </td>
       <td width="33%" valign="top">
-        <img src="./assets/projects/motobook.webp" alt="MotoBook — Motorcycle Tour & Rider Booking Platform" width="100%" />
+        <a href="https://github.com/AramGr1goryan/motobook">
+          <img src="./assets/projects/motobook.webp" alt="MotoBook — Motorcycle Tour & Rider Booking Platform" width="100%" />
+        </a>
         <br /><br />
         <strong>MotoBook — Motorcycle Tour Booking Marketplace</strong><br />
         <sub><code>Laravel 12</code> · <code>PHP 8.2</code> · <code>Tailwind 4</code> · <code>Vite 7</code></sub>
         <p>
           Multi-role tour &amp; rider booking platform with super-admin and individual biker portals, fleet &amp; route CRUD, per-biker availability calendars, online payments, and EN / RU / HY CMS settings.
         </p>
+        <a href="https://github.com/AramGr1goryan/motobook">Source Code →</a>
       </td>
       <td width="33%" valign="top">
         <a href="https://github.com/AramGr1goryan/tracking_app">
@@ -202,6 +213,7 @@ I take products from database schema and AI architecture all the way to polished
 </div>
 
 <p align="center">
+  <a href="https://aramgr1goryan.github.io"><strong>Live Portfolio ↗</strong></a> &nbsp;·&nbsp;
   <a href="https://t.me/aramgyan"><strong>Telegram (@aramgyan)</strong></a> &nbsp;·&nbsp;
   <a href="mailto:aramgrigoryan2k4@gmail.com"><strong>aramgrigoryan2k4@gmail.com</strong></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/a-g-yan"><strong>LinkedIn</strong></a>
